@@ -6,6 +6,16 @@ Reproducibility materials for the revised study:
 
 This repository investigates **how the unit of validation changes estimated predictive reliability** of machine-learning surrogates trained on National Renewable Energy Laboratory (NREL) 2024 ReEDS Standard Scenarios. The principal contrast is **random observation-level validation** versus **complete policy–sensitivity scenario-level holdout**; the two designs assess different prediction tasks.
 
+## Extended ASCE manuscript and archival records
+
+The extended manuscript is titled **Generalization Reliability, Predictive Uncertainty, and Scenario-Selection Risk of Machine Learning Surrogates for Electricity-System Capacity Expansion: Evidence from NREL ReEDS**. The historical results below remain associated with the earlier validation study; they are not replaced by the extended experiments.
+
+- Original NREL dataset: https://doi.org/10.25984/2504171
+- Extended computational workflow and supporting evidence (v4.0.0): https://doi.org/10.5281/zenodo.25124779
+- Separate supplemental document (Tables S1–S20 and Figs. S1–S6): https://doi.org/10.5281/zenodo.25208493 (DOI reserved; publication and public download not yet independently verified).
+
+The extended analysis includes family and policy holdouts, cross-model comparisons, linear prediction identification diagnostics, temporal extrapolation, empirical interval calibration, scenario screening and numerical robustness checks. The selected calibration-boundary audit was replayed exactly using archived inputs; independent end-to-end reproduction has not been established. The separate supplemental deposit does not replace the software archive or change its version-specific DOI.
+
 ## Study design
 
 - Full source dataset: 61 ReEDS scenarios, 48 states, 9 model years (2026–2050), 26,352 state–scenario–year rows.
@@ -84,7 +94,7 @@ This repository contains the reproducibility materials for the study *Validation
 
 The repository includes the R analysis code, exported validation results, supporting figures, `CITATION.cff`, and an MIT license.
 
-**Latest archived release:** v3.5.5 — ReEDS Machine Learning Surrogate Reproducibility Package.
+**Historical archived release:** v3.5.5 — ReEDS Machine Learning Surrogate Reproducibility Package.
 
 **Zenodo DOI:** https://doi.org/10.5281/zenodo.23306207
 
@@ -94,4 +104,4 @@ The updated research materials are also available through the GitHub repository:
 
 https://github.com/petersarpong1157-cmyk/reeds-ml-surrogate-standard-scenarios
 
-The latest Zenodo release provides a version-specific identifier for citing the revised research archive. The archived file contents should be checked against the repository before claiming complete reproducibility of the analysis.
+The historical Zenodo release provides a version-specific identifier for citing the earlier research archive. The archived file contents should be checked against the repository before claiming complete reproducibility of the analysis.
